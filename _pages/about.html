@@ -1,0 +1,50 @@
+---
+permalink: /
+title: "Rodrigo Cofré"
+description: "Rodrigo Cofré, researcher at Inria, Université Côte d'Azur. Mathematical models of brain dynamics, information theory and the neural basis of consciousness."
+author_profile: true
+redirect_from:
+  - /about/
+  - /about.html
+---
+
+<p class="home-lead">I build mathematical models of the brain to understand how neural activity gives rise to consciousness.</p>
+
+<p>I am a researcher (ISFP) in the CRONOS team at the Inria Centre at Université Côte d'Azur. I study how neurons and large-scale brain networks interact, in patients and healthy volunteers, across general anesthesia, sleep, disorders of consciousness and psychedelic experiences. By combining theory and experiment, I look for the principles that link brain structure, collective dynamics and conscious experience.</p>
+
+<p class="home-actions"><a href="{{ '/publications/' | relative_url }}">All publications</a> <a href="{{ '/cv/' | relative_url }}">CV</a> <a href="mailto:{{ site.author.email }}">Contact</a></p>
+
+<h2>Research</h2>
+<div class="home-themes">
+  <div>
+    <h3>States of consciousness</h3>
+    <p>How brain dynamics change when consciousness is lost or restored, in humans and other primates.</p>
+  </div>
+  <div>
+    <h3>Whole-brain models</h3>
+    <p>Biophysical simulations that link molecules, neuromodulation and anatomy to large-scale activity.</p>
+  </div>
+  <div>
+    <h3>Information and complexity</h3>
+    <p>Entropy production and high-order interactions as measures of how brain regions work together.</p>
+  </div>
+  <div>
+    <h3>Statistics of spiking networks</h3>
+    <p>Maximum entropy and thermodynamic formalism for the collective activity of neurons.</p>
+  </div>
+</div>
+
+<h2>Selected publications</h2>
+<ul class="pub-list">
+{% assign featured = site.publications | where: "featured", true | sort: "date" | reverse %}
+{% for pub in featured %}{% include publication-item.html %}{% endfor %}
+</ul>
+
+<h2>Latest</h2>
+<ul class="home-latest">
+{% assign latest = site.publications | concat: site.talks | sort: "date" | reverse %}
+{% for item in latest limit: 5 %}
+  <li><time datetime="{{ item.date | date: '%Y-%m' }}">{{ item.date | date: "%b %Y" }}</time>
+    <span>{% if item.collection == "talks" %}Talk{% else %}Paper{% endif %}: <a href="{{ item.url | relative_url }}">{{ item.title }}</a>, <em>{{ item.venue }}</em></span></li>
+{% endfor %}
+</ul>

@@ -1,0 +1,7 @@
+{% assign y = pub.date | date: "%Y" %}{% assign n = pub.authors | size %}
+<li class="pub">
+  <a class="pub__title" href="{{ pub.url | relative_url }}">{{ pub.title }}</a>
+  <div class="pub__authors">{% if n > 10 %}{{ pub.authors | slice: 0, 3 | join: ", " }}, … <strong>Rodrigo Cofré</strong>, … {{ pub.authors | last }}{% else %}{{ pub.authors | join: ", " | replace: "Rodrigo Cofré", "<strong>Rodrigo Cofré</strong>" }}{% endif %}</div>
+  <div class="pub__meta"><em>{{ pub.venue }}</em>{% unless include.hide_year or pub.venue contains y %} · {{ y }}{% endunless %}
+    <span class="pub__links"><a href="{{ pub.paper }}">Paper</a>{% if pub.code %} <a href="{{ pub.code }}">Code</a>{% endif %}</span></div>
+</li>

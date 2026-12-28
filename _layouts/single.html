@@ -36,6 +36,11 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.collection == 'publications' %}
+          <p class="pub__authors">{{ page.authors | join: ", " | replace: "Rodrigo Cofré", "<strong>Rodrigo Cofré</strong>" }}</p>
+          {% assign y = page.date | date: "%Y" %}<p><em>{{ page.venue }}</em>{% unless page.venue contains y %}, {{ y }}{% endunless %}</p>
+          <p class="home-actions"><a href="{{ page.paper }}">Paper</a>{% if page.code %} <a href="{{ page.code }}">Code</a>{% endif %} <a href="https://doi.org/{{ page.doi }}">DOI</a></p>
+          <h2>Abstract</h2>
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}

@@ -62,7 +62,7 @@ facebook:
   username               :
   app_id                 :
   publisher              :
-og_image                 : "/images/profile.png"                                  # CHANGED: was blank — links to your site on X/LinkedIn/Bluesky currently show an empty card. A 1200x630 figure from one of your papers would look better than the portrait; drop it in /images/ and point here.
+og_image                 : "profile.jpg"
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
@@ -73,7 +73,7 @@ social:
     - "https://www.linkedin.com/in/rodrigo-cofre-2a41821b9"
     - "https://github.com/rcofre"
     - "https://www.researchgate.net/profile/Rodrigo-Cofre-2"
-    # - "https://orcid.org/XXXX-XXXX-XXXX-XXXX"                                   # TODO: uncomment once you fill in your ORCID below
+    - "https://orcid.org/0000-0002-7498-7122"
 
 
 # Analytics
@@ -86,13 +86,13 @@ analytics:
 # Site Author
 author:
   name             : "Rodrigo Cofré"
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   bio              : "Researcher (ISFP) at Inria — CRONOS team"                    # CHANGED: was "Scientist" — this shows under your photo on every page
   location         : "Sophia Antipolis, France"                                    # CHANGED: was the whole region; a city reads more specific. Revert if you prefer.
   employer         : "Inria, Université Côte d'Azur"                               # CHANGED: was blank
   pubmed           : # "https://pubmed.ncbi.nlm.nih.gov/?term=Cofr%C3%A9%20R&cauthor_id=36464098"   # optional: uncomment to add a PubMed link to your sidebar
   googlescholar    : "https://scholar.google.fr/citations?user=jbbZoRcAAAAJ&hl=en"
-  email            : "rodrigo.cofre@inria.fr"                                      # CHANGED: guessed institutional address — VERIFY THIS before pushing, or revert to rodrigocofre@gmail.com
+  email            : "rodrigo.cofre-torres@inria.fr"
   researchgate     : "https://www.researchgate.net/profile/Rodrigo-Cofre-2"
   uri              :
   bitbucket        :
@@ -108,7 +108,7 @@ author:
   impactstory      : #"https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
   lastfm           :
   linkedin         : "rodrigo-cofre-2a41821b9"
-  orcid            : # "https://orcid.org/XXXX-XXXX-XXXX-XXXX"                     # TODO: fill in and uncomment — ORCID is expected on an academic page
+  orcid            : "https://orcid.org/0000-0002-7498-7122"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
