@@ -1,0 +1,37 @@
+# Videos on the Explore page. "img" is a file in assets/v2/img/explore/, without .jpg.
+- title: "Experiments that changed how we see ourselves"
+  tone: plain
+  items:
+    - {img: gorilla, title: "Count the passes", by: "Daniel Simons", url: "https://www.youtube.com/watch?v=vJG698U2Mvo", text: "Follow the players in white and count. Do not read the comments first."}
+    - {img: door, title: "The door study", by: "Daniel Simons", url: "https://www.youtube.com/watch?v=FWSxSQsspiQ", text: "You are giving directions to a stranger. Would you notice if he became someone else?"}
+    - {img: cards, title: "The colour changing card trick", by: "Richard Wiseman, Quirkology", url: "https://www.youtube.com/watch?v=v3iPrBrGSJM", text: "The trick is not the one you are watching."}
+    - {img: fairness, title: "Two monkeys were paid unequally", by: "Frans de Waal, TED", url: "https://www.youtube.com/watch?v=meiU6TxysCg", text: "One capuchin gets cucumber, the other gets grapes. The reaction made this experiment famous, and what it says about fairness is still debated."}
+    - {img: rubber, title: "The rubber hand illusion", by: "National Geographic", url: "https://www.youtube.com/watch?v=DphlhmtGRqI", text: "A few brush strokes are enough for the brain to adopt a fake hand."}
+    - {img: mcgurk, title: "The McGurk effect", by: "BBC", url: "https://www.youtube.com/watch?v=G-lN8vWm3m0", text: "Close your eyes and the sound changes. We also hear with our eyes."}
+- title: "Ramachandran and the strange logic of the brain"
+  tone: blush
+  items:
+    - {img: mirrorbox, title: "Three clues to understanding your brain", by: "V. S. Ramachandran, TED", url: "https://www.youtube.com/watch?v=Rl2LwnaUA-k", text: "Capgras delusion, phantom limbs and synaesthesia, told by the neurologist who treated a phantom with a mirror."}
+    - {img: phantom, title: "Releasing phantom limb pain", by: "University of California Television", url: "https://www.youtube.com/watch?v=jNTCFSuKEMA", text: "How a missing limb can hurt, and how to let it go."}
+    - {img: mirrorneurons, title: "The neurons that shaped civilization", by: "V. S. Ramachandran, TED", url: "https://www.youtube.com/watch?v=t0pwKzTRG5E", text: "A bold case for mirror neurons. Watch it as a hypothesis: many researchers find it too strong."}
+- title: "When a city overwhelms the mind"
+  tone: plain
+  items:
+    - {img: jerusalem, title: "Jerusalem syndrome: real or not?", by: "ReligionForBreakfast", url: "https://www.youtube.com/watch?v=lUTuWHLiAcI", text: "Some visitors come to believe they are biblical figures. Psychiatrists disagree on whether the city is the cause."}
+    - {img: paris, title: "Is Paris syndrome a real thing?", by: "Tom Scott", url: "https://www.youtube.com/watch?v=ByUPFYxy5vw", text: "The rare tourists for whom the real Paris is too far from the imagined one."}
+- title: "Switching consciousness off: general anaesthesia"
+  tone: blush
+  items:
+    - {img: asleep, title: "How does anaesthesia work?", by: "Steven Zheng, TED-Ed", url: "https://www.youtube.com/watch?v=B_tTymvDWXk", text: "Five minutes to start with, from the first ether operations to today."}
+    - {img: spectrogram, title: "The dynamics of the unconscious mind", by: "Emery Brown, TEDMED", url: "https://www.youtube.com/watch?v=X3P3Bla3SqI", text: "An anaesthesiologist and statistician shows what the brain does when we are not there."}
+    - {img: slowwaves, title: "Sleep and anaesthesia are not the same", by: "Emery Brown, Serious Science", url: "https://www.youtube.com/watch?v=D6eAZLG9ugU", text: "“We will put you to sleep” is a kind lie. Here is the difference."}
+- title: "Turning it up: psychedelics"
+  tone: plain
+  items:
+    - {img: receptor, title: "How do psychedelic drugs work on the brain?", by: "Imperial College London", url: "https://www.youtube.com/watch?v=jT5dZDnJ6J4", text: "The first brain imaging studies with psilocybin, explained by the team that ran them."}
+    - {img: trip, title: "How psychedelics change the brain", by: "NOVA, PBS", url: "https://www.youtube.com/watch?v=pKR-jvGlkNg", text: "What we know, and what we do not, about their effects and their use in therapy."}
+    - {img: kaleidoscope, title: "Lifting the veil", by: "Robin Carhart-Harris, TEDxWarwick", url: "https://www.youtube.com/watch?v=MZIaTaNR3gk", text: "Why a more disordered brain may be a more flexible one."}
+- title: "And you, reading this"
+  tone: blush
+  items:
+    - {img: reality, title: "Your brain hallucinates your conscious reality", by: "Anil Seth, TED", url: "https://www.youtube.com/watch?v=lyu7v7nWzfo", text: "Perception as the brain’s best guess. When we agree about our hallucinations, we call it reality."}

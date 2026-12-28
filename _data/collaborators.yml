@@ -1,0 +1,48 @@
+# Co-authors since 2022: two or more papers together, or one recent paper in a small team.
+- country: France
+  people:
+    - {name: "Alain Destexhe", place: "NeuroPSI, Paris-Saclay", url: "https://neuropsi.cnrs.fr/annuaire/alain-destexhe/"}
+    - {name: "Béchir Jarraya", place: "Hôpital Foch and NeuroSpin", url: "https://scholar.google.com/citations?user=Bfkkb-UAAAAJ&hl=en"}
+    - {name: "Lynn Uhrig", place: "NeuroSpin, CEA and Inserm", url: "https://orcid.org/0000-0002-2737-0197"}
+    - {name: "Jordy Tasserie", place: "NeuroSpin, CEA and Inserm", url: "https://orcid.org/0000-0001-9626-7823"}
+    - {name: "Pablo Castro", place: "NeuroSpin, CEA and Inserm", url: "https://orcid.org/0009-0005-7262-0916"}
+    - {name: "Jacobo Sitt", place: "Paris Brain Institute", url: "https://institutducerveau-icm.org/en/member/?user=1006"}
+    - {name: "Iván Mindlin", place: "Paris Brain Institute", url: "https://orcid.org/0000-0001-6041-6081"}
+    - {name: "Laouen Belloli", place: "Paris Brain Institute", url: "https://orcid.org/0000-0002-4093-7135"}
+    - {name: "Federico Tesler", place: "NeuroPSI, Paris-Saclay", url: "https://orcid.org/0000-0001-5093-6913"}
+    - {name: "Matthieu Gilson", place: "Institut de Neurosciences de la Timone", url: "https://orcid.org/0000-0002-6726-7207"}
+- country: United Kingdom
+  people:
+    - {name: "Andrea Luppi", place: "University of Oxford", url: "https://scholar.google.com/citations?user=oHHFZY4AAAAJ&hl=en"}
+    - {name: "Pedro Mediano", place: "Imperial College London", url: "https://pmediano.gitlab.io/"}
+    - {name: "Fernando Rosas", place: "University of Sussex", url: "https://www.researchgate.net/profile/Fernando-Rosas-3"}
+    - {name: "Morten Kringelbach", place: "University of Oxford", url: "https://orcid.org/0000-0002-3908-6898"}
+    - {name: "Emmanuel Stamatakis", place: "University of Cambridge", url: "https://orcid.org/0000-0001-6955-9601"}
+    - {name: "David Menon", place: "University of Cambridge", url: "https://orcid.org/0000-0002-3228-9692"}
+    - {name: "Marilyn Gatica", place: "Northeastern University London", url: "https://www.researchgate.net/profile/Marilyn-Gatica-2"}
+- country: Spain
+  people:
+    - {name: "Gustavo Deco", place: "Universitat Pompeu Fabra", url: "https://www.upf.edu/web/cns/gustavo"}
+    - {name: "Yonatan Sanz Perl", place: "Universitat Pompeu Fabra", url: "https://scholar.google.com/citations?user=pIveN8AAAAAJ&hl=es"}
+    - {name: "Rubén Herzog", place: "IFISC, Universitat de les Illes Balears", url: "https://scholar.google.com/citations?user=GDW5LSsAAAAJ&hl=es"}
+    - {name: "Jesus Cortes", place: "Biobizkaia and Ikerbasque", url: "https://jesuscortes.info/"}
+- country: Rest of Europe
+  people:
+    - {name: "Joana Cabral", place: "Portugal", url: "https://sites.google.com/site/cvjoanacabral/"}
+    - {name: "Alessandro Gozzi", place: "Italian Institute of Technology", url: "https://orcid.org/0000-0002-5731-4137"}
+    - {name: "Camilo Signorelli", place: "University of Copenhagen, Denmark", url: "https://orcid.org/0000-0002-2110-7646"}
+    - {name: "Carlos Coronel-Oliveros", place: "Trinity College Dublin, Ireland", url: "https://www.researchgate.net/profile/Carlos-Coronel-Oliveros-2"}
+    - {name: "Maria Sacha", place: "Max Planck Institute of Psychiatry, Germany", url: "https://orcid.org/0009-0003-0959-4132"}
+    - {name: "Carsten Gießing", place: "University of Oldenburg, Germany", url: "https://orcid.org/0000-0002-3293-0937"}
+- country: Latin America
+  people:
+    - {name: "Enzo Tagliazucchi", place: "University of Buenos Aires, Argentina", url: "https://www.cocucolab.org/"}
+    - {name: "Diego Fernández Slezak", place: "University of Buenos Aires, Argentina", url: "https://orcid.org/0000-0001-6348-1559"}
+    - {name: "Patricio Orio", place: "University of Valparaíso, Chile", url: "https://www.researchgate.net/profile/Patricio-Orio"}
+    - {name: "Vicente Medel", place: "Universidad Adolfo Ibáñez, Chile", url: "https://orcid.org/0000-0003-2443-8683"}
+- country: North America
+  people:
+    - {name: "Bratislav Misic", place: "McGill University, Canada", url: "https://netneurolab.github.io/"}
+    - {name: "Zhen-Qi Liu", place: "McGill University, Canada", url: "https://orcid.org/0000-0003-0917-7905"}
+    - {name: "Robin Carhart-Harris", place: "UC San Francisco, USA", url: "https://www.carhartharrislab.com"}
+    - {name: "Zirui Huang", place: "University of Michigan, USA", url: "https://medschool.umich.edu/profile/5279/zirui-huang"}

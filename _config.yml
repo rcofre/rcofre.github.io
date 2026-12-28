@@ -190,12 +190,6 @@ collections:
   publications:
     output: true
     permalink: /:collection/:path/
-  others:
-    output: true
-    permalink: /:collection/:path/
-  collaborators:
-    output: true
-    permalink: /:collection/:path/
   talks:
     output: true
     permalink: /:collection/:path/
@@ -210,8 +204,6 @@ defaults:
   - scope: {path: "", type: talks}
     values: {layout: v2-text}
   - scope: {path: "", type: teaching}
-    values: {layout: v2-text}
-  - scope: {path: "", type: others}
     values: {layout: v2-text}
 
 # First year shown on the publications page. Older papers keep their own page.

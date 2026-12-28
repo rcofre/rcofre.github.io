@@ -1,0 +1,22 @@
+---
+permalink: /explore/
+title: "Explore"
+lead: "Illusions, experiments and stories about the mind. No equations needed, only curiosity."
+description: "Interactive illusions, famous psychology experiments, and videos on anaesthesia, psychedelics and the strange logic of the brain, chosen by Rodrigo Cofré."
+tone: coral
+cover: explore/kaleidoscope
+redirect_from:
+  - /others/
+---
+<section class="demo dark"><div><h2>Make the dots disappear</h2><p>Look at the green dot in the middle and do not move your eyes. Within seconds the yellow dots start to vanish, one by one. They never leave the screen.</p><p>This is motion-induced blindness. The image reaches your eyes, but not your awareness, which is why it is useful for studying consciousness.</p><div class="acts"><button class="btn on" id="mib-b" type="button">Pause</button><a class="btn" href="https://michaelbach.de/ot/mot-mib/">Learn more</a></div></div><canvas id="mib" role="img" aria-label="A rotating grid of blue crosses with a green dot in the centre and three fixed yellow dots"></canvas></section>
+<section class="demo pinkbg"><canvas id="munker" role="img" aria-label="Nine discs crossed by coloured stripes"></canvas><div><h2>How many colours of disc?</h2><p>Three, it seems: some look pinkish, some greenish, some violet. Step back if you need to, then remove the stripes.</p><p>All nine discs have exactly the same colour. The brain mixes each one with the stripes that cross it, an effect known as the Munker illusion.</p><div class="acts"><button class="btn on" id="munker-b" type="button">Remove the stripes</button></div></div></section>
+{% for g in site.data.explore %}<section class="band{% if g.tone == 'blush' %} blush{% endif %}"><h2>{{ g.title }}</h2><div class="grid vids{% if g.items.size == 1 %} one{% endif %}{% if g.items.size == 2 %} pair{% endif %}">{% for v in g.items %}<a class="vid" href="{{ v.url }}"><span class="shot"><img src="{{ '/assets/v2/img/explore/' | append: v.img | append: '.jpg' | relative_url }}" alt="" width="960" height="540" loading="lazy"><span class="play" aria-hidden="true"></span></span><b>{{ v.title }}</b><span class="meta">{{ v.by }}</span><span class="d">{{ v.text }}</span></a>{% endfor %}</div></section>{% endfor %}
+<section class="band"><h2>More illusions I love</h2><div class="rows">
+<a href="https://www.ritsumei.ac.jp/~akitaoka/index-e.html"><b>Akiyoshi Kitaoka’s illusion pages</b><span>The master of still images that move. Start with the rotating snakes</span></a>
+<a href="https://michaelbach.de/ot/"><b>Michael Bach’s collection</b><span>More than a hundred interactive illusions, each with a scientific explanation</span></a>
+<a href="https://twitter.com/SteveStuWill/status/1568267989014700033"><b>The spinning dancer, three times</b><span>The dancer in the middle turns the way of the one you looked at last</span></a>
+<a href="https://twitter.com/Limportant_fr/status/1515234093155463179"><b>These cubes are not moving</b><span>Only their edges flicker</span></a>
+<a href="https://twitter.com/AkiyoshiKitaoka/status/1446755629545054211"><b>Illusory red</b><span>There may be less red in this picture than you think</span></a>
+<a href="https://twitter.com/AkiyoshiKitaoka/status/1480686029611073538"><b>Four cans, one gradient</b><span>All four have the same luminance</span></a>
+</div><p class="meta" style="margin-top:26px">The pictures on this page are illustrations made for this site, not frames from the videos.</p></section>
+<script src="{{ '/assets/v2/demos.js' | relative_url }}"></script>

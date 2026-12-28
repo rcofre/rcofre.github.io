@@ -1,0 +1,8 @@
+---
+permalink: /collaborators/
+title: "Collaborators"
+lead: "The people behind the papers, across Europe and the Americas."
+tone: wine
+---
+<section class="net"><img src="{{ '/assets/v2/img/network.jpg' | relative_url }}" alt="Network of co-authors since 2022. Andrea Luppi and Alain Destexhe are the most frequent." width="1600" height="900"><p>My co-authors since 2022. A line joins two people who share a paper with me; larger and redder circles mean more papers together.</p></section>
+<section class="band"><div class="people">{% for g in site.data.collaborators %}<div><h2>{{ g.country }}</h2><ul>{% for p in g.people %}<li><a href="{{ p.url }}">{{ p.name }}</a><span>{{ p.place }}</span></li>{% endfor %}</ul></div>{% endfor %}</div></section>

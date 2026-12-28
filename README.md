@@ -32,6 +32,8 @@ It then appears on the publications page, in its research lines, and under Lates
 
 - Research lines: `_data/themes.yml`
 - Talks: one file per talk in `_talks/`; add `watch:` with a link to list it under "Watch and listen"
+- Videos on the Explore page: `_data/explore.yml`; live illusions: `assets/v2/demos.js`
+- Collaborators: `_data/collaborators.yml`; `python3 tools/explore.py` redraws the co-author network
 - First year listed on the publications page: `publications_since` in `_config.yml`
 - Design: `_layouts/v2*.html`, `_includes/v2-*.html`, `assets/v2/`
 - Illustrations: `tools/covers.py` draws the covers in `assets/v2/img/`

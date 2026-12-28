@@ -9,6 +9,8 @@ main:
     url: /talks/
   - title: "Teaching"
     url: /teaching/
+  - title: "Explore"
+    url: /explore/
   - title: "CV"
     url: /cv/
   - title: "Join"
