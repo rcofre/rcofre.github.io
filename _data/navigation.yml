@@ -1,21 +1,15 @@
-# main links links
 main:
+  - title: "Research"
+    url: /research/
   - title: "Publications"
     url: /publications/
-
+  - title: "Software"
+    url: /software/
   - title: "Talks"
-    url: /talks/    
-
+    url: /talks/
   - title: "Teaching"
-    url: /teaching/    
-    
+    url: /teaching/
   - title: "CV"
     url: /cv/
-    
-  - title: "Collaborators"
-    url: /collaborators/
-
-  - title: "Others"
-    url: /others/
-    
-    
+  - title: "Join"
+    url: /join/

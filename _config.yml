@@ -153,6 +153,8 @@ exclude:
   - package.json
   - tmp
   - vendor
+  - tools
+  - README.md
 keep_files:
   - .git
   - .svn
@@ -201,68 +203,19 @@ collections:
 
 # Defaults
 defaults:
-  # _posts
-  - scope:
-      path: ""
-      type: posts
-    values:
-      layout: single
-      author_profile: true
-      read_time: true
-      comments: true
-      share: true
-      related: true
-  # _pages
-  - scope:
-      path: ""
-      type: pages
-    values:
-      layout: single
-      author_profile: true
-  # _teaching
-  - scope:
-      path: ""
-      type: teaching
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _publications
-  - scope:
-      path: ""
-      type: publications
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
-  # _others
-  - scope:
-      path: ""
-      type: others
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true                                                               # CHANGED: was "comment: true" (typo — singular). Same fix in _collaborators below.
-  # _collaborators
-  - scope:
-      path: ""
-      type: collaborators
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true                                                               # CHANGED: was "comment: true"
-  # _talks
-  - scope:
-      path: ""
-      type: talks
-    values:
-      layout: talk
-      author_profile: true
-      share: true
+  - scope: {path: "", type: pages}
+    values: {layout: v2}
+  - scope: {path: "", type: publications}
+    values: {layout: v2-paper}
+  - scope: {path: "", type: talks}
+    values: {layout: v2-text}
+  - scope: {path: "", type: teaching}
+    values: {layout: v2-text}
+  - scope: {path: "", type: others}
+    values: {layout: v2-text}
+
+# First year shown on the publications page. Older papers keep their own page.
+publications_since       : 2022
 
 # Sass/SCSS
 sass:

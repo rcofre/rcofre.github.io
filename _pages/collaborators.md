@@ -1,11 +1,10 @@
 ---
-layout: archive
 title: "Collaborators"
 permalink: /collaborators/
-author_profile: true
+tone: wine
+layout: v2-text
+lead: "People I have worked with, in alphabetical order."
 ---
-
-People I have worked with, in alphabetical order.
 
 - [Joana Cabral](https://sites.google.com/site/cvjoanacabral/) (Portugal)
 - [Robin Carhart-Harris](https://www.carhartharrislab.com) (USA)

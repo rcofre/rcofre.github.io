@@ -1,0 +1,10 @@
+---
+permalink: /research/
+title: "Research"
+lead: "What changes in the brain when consciousness fades, transforms or returns? Four connected lines of work, moving between theory, models and imaging data."
+tone: wine
+---
+{% for t in site.data.themes %}<section class="theme {{ t.tone }}" id="{{ t.key }}"><img class="big" src="{{ '/assets/v2/img/' | append: t.cover | append: '.jpg' | relative_url }}" alt="" width="1200" height="900"{% unless forloop.first %} loading="lazy"{% endunless %}><div class="txt"><h2>{{ t.title }}</h2><p class="q">{{ t.question }}</p><p>{{ t.text }}</p>
+{% if t.figure %}<figure><img src="{{ '/assets/v2/img/' | append: t.figure | append: '.jpg' | relative_url }}" alt="{{ t.caption }}" loading="lazy"><figcaption>{{ t.caption }} Cropped from Fig. 1 of <a href="{{ t.source_url }}">{{ t.source }}</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</figcaption></figure>{% endif %}
+<h3>Papers</h3><ul>{% assign ps = site.publications | sort: 'date' | reverse %}{% for p in ps %}{% if p.cover and p.themes contains t.key %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a>, {{ p.date | date: '%Y' }}</li>{% endif %}{% endfor %}</ul></div></section>{% endfor %}
+<section class="band"><h2>People I work with</h2><p>Most of this work is shared with colleagues in Europe and the Americas. <a href="{{ '/collaborators/' | relative_url }}">See the list</a></p></section>

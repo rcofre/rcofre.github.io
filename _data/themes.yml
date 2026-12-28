@@ -1,0 +1,33 @@
+# The four research lines. "key" is what goes in "themes:" of each paper.
+- key: consciousness
+  title: "Loss and recovery of consciousness"
+  tone: wine
+  cover: thalamus
+  question: "Which signatures of brain dynamics follow consciousness, whatever the drug, injury or species?"
+  text: "Under anaesthesia, brain activity becomes increasingly constrained by its anatomical wiring. With collaborators I track this effect in humans and in other animals, and study how stimulating the central thalamus can restore responsiveness."
+  figure: fig-phylogeny
+  caption: "From brain signals to thousands of dynamical features."
+  source: "Luppi et al., Nature Neuroscience 2026"
+  source_url: "https://doi.org/10.1038/s41593-026-02460-4"
+- key: information
+  title: "Higher-order information"
+  tone: cobalt
+  cover: thoi
+  question: "What does a group of brain regions know that no pair of them does?"
+  text: "Functional connectivity compares regions two at a time. Multivariate information theory separates redundancy, where regions carry the same information, from synergy, which exists only in the whole. I develop these measures and the software that makes them usable on real recordings."
+- key: models
+  title: "Whole-brain models"
+  tone: coral
+  cover: parcels
+  question: "Which mechanisms could produce the dynamics we observe?"
+  text: "We couple local models of neural populations through measured anatomical connections, and compare the simulated activity with imaging data. The model then works as a digital scalpel: we can change one mechanism at a time, which no experiment in patients would allow."
+  figure: fig-controllers
+  caption: "Two ways to model a brain from its connectome."
+  source: "Luppi et al., Nature Human Behaviour 2026"
+  source_url: "https://doi.org/10.1038/s41562-025-02381-5"
+- key: neuromodulation
+  title: "Psychedelics and neuromodulation"
+  tone: pink
+  cover: psychedelic
+  question: "How does a change in brain chemistry reshape activity on a fixed anatomy?"
+  text: "Psychedelics increase the entropy of spontaneous brain activity. We use whole-brain models to ask how serotonin 2A receptors could drive this increase and where it is strongest, and extend the approach to the cholinergic system."

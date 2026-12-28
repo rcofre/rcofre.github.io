@@ -1,16 +1,9 @@
 ---
-layout: archive
-title: "Talks and presentations"
 permalink: /talks/
-author_profile: true
+title: "Talks"
+lead: "Seminars, radio and tutorials, in English, French and Spanish."
+tone: wine
 ---
-
-{% if site.talkmap_link == true %}
-
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
-
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
+{% assign ts = site.talks | sort: 'date' | reverse %}<section class="band"><h2>Watch and listen</h2><div class="media">{% for t in ts %}{% if t.watch %}<a href="{{ t.watch }}"><span class="play" aria-hidden="true"></span><span><b>{{ t.title }}</b><span>{{ t.type }}, {{ t.venue }}, {{ t.date | date: '%Y' }}</span></span></a>{% endif %}{% endfor %}</div></section>
+<section class="band blush"><h2>Conversations in Valparaíso</h2><p>Short interviews with visiting scientists at the LACONEU summer school.</p><div class="chips"><a class="btn" href="https://www.youtube.com/watch?v=UIGvxVCeDlU">Robin Carhart-Harris</a><a class="btn" href="https://www.youtube.com/watch?v=Ui4RpvZGsCo">Thierry Mora</a><a class="btn" href="https://www.youtube.com/watch?v=n7eOaA5pdFs">Dante Chialvo</a><a class="btn" href="https://www.youtube.com/watch?v=LQ58Dsm6vUo">Henrik Jensen</a><a class="btn" href="https://www.youtube.com/watch?v=aWI7xP_hdwM">Peter Robinson</a><a class="btn" href="https://www.youtube.com/watch?v=zRbyXzaIN8A">Fernando Rosas</a><a class="btn" href="https://www.youtube.com/watch?v=iMnsLffQ2-8">Pedro Mediano</a></div></section>
+<section class="band"><h2>Other talks</h2><ul class="news">{% for t in ts %}{% unless t.watch or t.title == 'Short Interviews' %}<li><time datetime="{{ t.date | date: '%Y-%m-%d' }}">{{ t.date | date: '%b %Y' }}</time><span><a href="{{ t.url | relative_url }}">{{ t.title }}</a>, {{ t.venue }}</span></li>{% endunless %}{% endfor %}</ul></section>

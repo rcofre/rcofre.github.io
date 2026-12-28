@@ -1,8 +1,8 @@
 ---
 title: "Comprehensive profiling of brain dynamics during anesthesia across phylogeny"
 collection: publications
-date: 2026-09-01
-venue: "Nat Neurosci (2026)"
+date: 2026-09-29
+venue: "Nature Neuroscience"
 authors:
   - "Andrea I. Luppi"
   - "Lynn Uhrig"
@@ -35,6 +35,9 @@ authors:
 doi: "10.1038/s41593-026-02460-4"
 paper: "https://www.nature.com/articles/s41593-026-02460-4"
 code: "https://github.com/benfulcher/hctsa"
+cover: phylogeny
+themes: [consciousness]
+fulltext: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13823529/"
 featured: true
 ---
 

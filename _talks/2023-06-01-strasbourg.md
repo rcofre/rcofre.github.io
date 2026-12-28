@@ -6,6 +6,7 @@ permalink: /talks/2023-structure-function-consciousness-strasbourg/
 venue: "Université de Strasbourg"
 date: 2023-06-01
 location: "Strasbourg, France"
+watch: "https://www.youtube.com/watch?v=QnWoPyu7yuI"
 ---
 
 [Watch here](https://www.youtube.com/watch?v=QnWoPyu7yuI&t=1662s&ab_channel=Funsy-Seminars)

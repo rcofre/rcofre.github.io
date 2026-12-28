@@ -8,6 +8,7 @@ redirect_from:
 venue: "Inria Sophia-Antipolis"
 date: 2021-10-20
 location: "Nice, France"
+watch: "https://pod.univ-cotedazur.fr/video/12323-mini-course-rodrigo-cofre-whole-brain-models_part1/"
 ---
 
 [Watch here](https://pod.univ-cotedazur.fr/video/12323-mini-course-rodrigo-cofre-whole-brain-models_part1/)

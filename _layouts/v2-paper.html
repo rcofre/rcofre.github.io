@@ -1,0 +1,12 @@
+---
+layout: v2
+---
+<article class="band paper">
+<div>{% if page.cover %}<img class="cover" src="{{ '/assets/v2/img/' | append: page.cover | append: '.jpg' | relative_url }}" alt="" width="1200" height="900"><p class="cap">Illustration for this site, not a figure from the paper.</p>{% endif %}</div>
+<div>{% if page.retracted %}<p class="ret">This article was retracted in September 2022. <a href="{{ page.retracted }}">Read the retraction note</a></p>{% endif %}
+<p class="meta">{{ page.venue }}, {{ page.date | date: '%Y' }}</p>
+<p class="authors">{{ page.authors | join: ', ' | replace: 'Rodrigo Cofré', '<b>Rodrigo Cofré</b>' }}</p>
+{% include v2-links.html p=page big=true %}
+<h2>Summary</h2>{{ content }}
+<p><a href="{{ '/publications/' | relative_url }}">All publications</a></p></div>
+</article>

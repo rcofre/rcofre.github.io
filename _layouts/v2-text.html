@@ -1,0 +1,6 @@
+---
+layout: v2
+---
+<section class="band prose">{% if page.venue %}<p class="meta">{{ page.type }}{% if page.type %}, {% endif %}{{ page.venue }}{% if page.collection == 'talks' %}, {{ page.date | date: '%-d %B %Y' }}{% endif %}</p>{% endif %}
+{% if page.watch %}<p><a class="btn on" href="{{ page.watch }}">{% if page.type == 'Media' %}Listen{% else %}Watch{% endif %}</a></p>{% endif %}
+{{ content }}</section>

@@ -1,0 +1,4 @@
+{% assign c = include.p %}{% assign n = c.authors | size %}<article class="card" data-t="{{ c.themes | join: ' ' }}"><a class="pic" href="{{ c.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ '/assets/v2/img/' | append: c.cover | append: '.jpg' | relative_url }}" alt="" width="1200" height="900" loading="lazy"></a>
+<p class="meta">{{ c.venue }}, {{ c.date | date: '%Y' }}</p><h3><a href="{{ c.url | relative_url }}">{{ c.title }}</a></h3>
+<p class="authors">{% if n > 9 %}{% assign h = c.authors | slice: 0, 3 | join: ', ' %}{{ h | replace: 'Rodrigo Cofré', '<b>Rodrigo Cofré</b>' }}, …{% unless h contains 'Rodrigo Cofré' %} <b>Rodrigo Cofré</b>, …{% endunless %}{% unless c.authors.last == 'Rodrigo Cofré' %} {{ c.authors | last }}{% endunless %}{% else %}{{ c.authors | join: ', ' | replace: 'Rodrigo Cofré', '<b>Rodrigo Cofré</b>' }}{% endif %}</p>
+{% include v2-links.html p=c %}</article>

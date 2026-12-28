@@ -1,12 +1,8 @@
 ---
-layout: archive
-title: "Teaching"
 permalink: /teaching/
-author_profile: true
+title: "Teaching"
+tone: pink
 ---
-
-{% include base_path %}
-
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
-{% endfor %}
+<section class="band"><h2>Université Côte d’Azur</h2><div class="rows"><div><b>Introduction to Modeling in Neuroscience and Cognition</b><span>MSc Modeling for Neuronal and Cognitive Systems, 2024 to 2026</span></div><div><b>Scientific Communication</b><span>MSc Modeling for Neuronal and Cognitive Systems, 2025 and 2026</span></div><div><b>Digital Expertise I and II</b><span>MSc SmartEdTech, 2025 and 2026</span></div></div></section>
+<section class="band blush"><h2>Before</h2><div class="rows">{% assign te = site.teaching | sort: 'date' | reverse %}{% for t in te %}{% unless t.title contains 'Nice' %}<a href="{{ t.url | relative_url }}"><b>{{ t.venue }}</b><span>{{ t.type }}</span></a>{% endunless %}{% endfor %}</div></section>
+<section class="band"><h2>Your brain guesses what it sees</h2><p>My collection of favourite visual illusions. <a href="{{ '/others/' | relative_url }}">Open the collection</a></p></section>

@@ -1,0 +1,9 @@
+---
+permalink: /publications/
+title: "Publications"
+lead: "Papers from the last five years. Earlier work is on Google Scholar."
+tone: cobalt
+---
+<section class="band"><div class="tools"><input id="q" type="search" placeholder="Search title, author or journal" aria-label="Search publications"><button class="btn" data-k="" aria-pressed="true">All</button>{% for t in site.data.themes %}<button class="btn" data-k="{{ t.key }}" aria-pressed="false">{{ t.title }}</button>{% endfor %}</div><p class="meta" id="count" aria-live="polite"></p>
+<div class="grid" id="list">{% assign since = site.publications_since | append: '' %}{% assign ps = site.publications | sort: 'date' | reverse %}{% for p in ps %}{% assign y = p.date | date: '%Y' %}{% if y >= since and p.cover %}{% include v2-card.html p=p %}{% endif %}{% endfor %}</div>
+<p class="more"><a class="btn" href="{{ site.author.googlescholar }}">Earlier papers on Google Scholar</a></p></section>

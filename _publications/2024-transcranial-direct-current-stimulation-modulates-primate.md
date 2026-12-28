@@ -2,7 +2,7 @@
 title: "Transcranial direct current stimulation modulates primate brain dynamics across states of consciousness"
 collection: publications
 date: 2024-10-01
-venue: "eLife 13:RP101688"
+venue: "eLife 13, RP101688"
 authors:
   - "Guylaine Hoffner"
   - "Pablo Castro"
@@ -19,6 +19,8 @@ paper: "https://elifesciences.org/reviewed-preprints/101688#tab-content"
 code: "https://github.com/Krigsa/phase_coherence_kmeans"
 redirect_from:
   - "/publications/2023-01-01-paper-title-number-0000001/"
+cover: stimulation
+themes: [consciousness]
 ---
 
 Background: Transcranial direct current stimulation (tDCS) is a non-invasive
