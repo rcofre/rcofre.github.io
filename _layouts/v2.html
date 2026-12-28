@@ -26,7 +26,7 @@
 {% if u == '/' %}{% include v2-hero.html %}{% endif %}
 </header>
 <main id="main">{{ content }}</main>
-<footer><div><b>Rodrigo Cofré</b><br>Inria Centre at Université Côte d’Azur, CRONOS team<br>Sophia Antipolis, France<br><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></div>
+<footer><div><b>Rodrigo Cofré</b><br>Inria Centre at Université Côte d’Azur, CRONOS team<br>Sophia Antipolis, France<br><a href="#" onclick="this.href='mailto:'+this.textContent.trim().replace(' at ',String.fromCharCode(64))">{{ site.author.email }}</a></div>
 <div class="links"><a href="{{ site.author.googlescholar }}">Google Scholar</a><a href="{{ site.author.orcid }}">ORCID</a><a href="https://github.com/{{ site.author.github }}">GitHub</a><a href="https://www.linkedin.com/in/{{ site.author.linkedin }}">LinkedIn</a><a href="{{ site.author.researchgate }}">ResearchGate</a></div></footer>
 <script src="{{ '/assets/v2/site.js' | relative_url }}"></script>
 {% if u == '/' %}<script src="{{ '/assets/v2/brain-data.js' | relative_url }}"></script><script src="{{ '/assets/v2/brain.js' | relative_url }}"></script>{% endif %}
