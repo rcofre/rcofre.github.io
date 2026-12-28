@@ -1,4 +1,4 @@
-# Co-authors since 2022: two or more papers together, or one recent paper in a small team.
+# Co-authors since 2022 (two or more papers, or one recent paper in a small team) and current collaborators.
 - country: France
   people:
     - {name: "Alain Destexhe", place: "NeuroPSI, Paris-Saclay", url: "https://neuropsi.cnrs.fr/annuaire/alain-destexhe/"}
@@ -11,6 +11,7 @@
     - {name: "Laouen Belloli", place: "Paris Brain Institute", url: "https://orcid.org/0000-0002-4093-7135"}
     - {name: "Federico Tesler", place: "NeuroPSI, Paris-Saclay", url: "https://orcid.org/0000-0001-5093-6913"}
     - {name: "Matthieu Gilson", place: "Institut de Neurosciences de la Timone", url: "https://orcid.org/0000-0002-6726-7207"}
+    - {name: "Stein Silva", place: "ToNIC, Inserm and Toulouse University Hospital", url: "https://orcid.org/0000-0001-9690-7413"}
 - country: United Kingdom
   people:
     - {name: "Andrea Luppi", place: "University of Oxford", url: "https://scholar.google.com/citations?user=oHHFZY4AAAAJ&hl=en"}
