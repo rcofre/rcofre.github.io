@@ -122,6 +122,15 @@ if __name__=='__main__':
     f,a=new(PNK);x=np.linspace(0,1200,400);cm=LC.from_list('q',[COB,'#7d1f3f',COR])
     for i,g in enumerate(np.linspace(.6,7,16)):a.plot(x,90+720/(1+np.exp(-g*(x-600+(i-8)*9)/230)),color=cm(i/15),lw=9,alpha=.92)
     sv(f,'gain')
+    # 5-HT2A activation: synchronous volleys give way to denser, asynchronous irregular firing
+    f,a=new(COB);r=R(8);rows=46;ys=np.linspace(70,830,rows);seg=[[],[],[]]
+    for i,y in enumerate(ys):
+        v=np.concatenate([x0+r.normal(0,9,3) for x0 in np.arange(75,640,92)]);v=v[r.random(len(v))<.75*(1-1/(1+np.exp(-(v-560)/38)))]
+        u=r.uniform(40,1160,150);u=u[r.random(150)<.5/(1+np.exp(-(u-590)/45))]
+        for x in v:seg[0].append([(x,y-6.5),(x,y+6.5)])
+        for x in u:seg[1+(r.random()<.42)].append([(x,y-6.5),(x,y+6.5)])
+    for s,c in zip(seg,(SKY,CRM,ROSE)):a.add_collection(LineCollection(s,colors=c,linewidths=4.6,capstyle='round'))
+    sv(f,'spikes')
     # structure and function: connectome over cortex
     f,a=new(COR);r=R(12);q=brain(a,600,450,545,None);vis=np.where(q[:,2]>.1)[0];s=[int(r.choice(vis))]
     for _ in range(47):dd=np.min([np.hypot(*(q[vis,:2]-q[j,:2]).T) for j in s],0);s.append(int(vis[dd.argmax()]))
